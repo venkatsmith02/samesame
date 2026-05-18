@@ -2,7 +2,7 @@ import os
 import shutil
 image_folder = r"C:\Users\venka\Downloads\16-05-26\New folder\images"
 label_folder = r"C:\Users\venka\Downloads\16-05-26\New folder\labels"
-output_folder = r"C:\Users\venka\Downloads\16-05-26\New folder\output"
+output_folder = r"C:\Users\venka\Downloads\16-05-26\New folder\outpu"
 
 images_output = os.path.join(output_folder, "images")
 labels_output = os.path.join(output_folder, "labels")
